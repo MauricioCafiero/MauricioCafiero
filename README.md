@@ -46,6 +46,7 @@ An OpenMM molecular-dynamics pipeline for solvated protein/ligand complexes and 
 - [MD_openmm](https://github.com/MauricioCafiero/MD_openmm) — OpenMM molecular dynamics pipeline
 - [Boltz](https://github.com/MauricioCafiero/Boltz) — scripts for running Boltz on the API
 - [boltz_local](https://github.com/MauricioCafiero/boltz_local) — Boltz-2 protein/ligand cofolding and affinity on Apple silicon (MPS)
+- [nesso_local](https://github.com/MauricioCafiero/nesso_local) — Nesso-1 structure-free binding affinity from sequence + SMILES, on Apple silicon
 - [cafprot](https://github.com/MauricioCafiero/cafprot) — pH-aware protonation for ligands (SMILES) and receptors (PDB)
 - [FAO_MOLPROP_CLI](https://github.com/MauricioCafiero/FAO_MOLPROP_CLI) — adversarial molecule optimization from the CLI
 - [MolecularPropertyOptimization](https://github.com/MauricioCafiero/MolecularPropertyOptimization) — agentic molecular property optimization
@@ -60,6 +61,7 @@ An OpenMM molecular-dynamics pipeline for solvated protein/ligand complexes and 
 - [CheMLAgent](https://github.com/MauricioCafiero/CheMLAgent) — agent for cleaning CSVs, featurizing molecules, training ML models
 - [admet_assist](https://github.com/MauricioCafiero/admet_assist) — Chemprop MPNN ADMET models
 - [MACE_UseAndTrain](https://github.com/MauricioCafiero/MACE_UseAndTrain) — use/fine-tune MACE for small molecules
+- [schnet_train_inference](https://github.com/MauricioCafiero/schnet_train_inference) — train SchNet/PaiNN potentials from scratch on GFN2-xTB data
 - [Simple_Molecular_Graph_models](https://github.com/MauricioCafiero/Simple_Molecular_Graph_models) — MPNN and classical ML models for molecular graphs
 - [smiles_embed](https://github.com/MauricioCafiero/smiles_embed) — SMILES embedding model training
 - [SMILES_GPT](https://github.com/MauricioCafiero/SMILES_GPT) — GPT for SMILES generation
@@ -76,6 +78,9 @@ An OpenMM molecular-dynamics pipeline for solvated protein/ligand complexes and 
 - [NBO_CorrelatedGaussians](https://github.com/MauricioCafiero/NBO_CorrelatedGaussians) — non-Born-Oppenheimer explicitly correlated spherical floating gaussians
 - [ExplicitlyCorrelatedGaussians_StochasticGrowth](https://github.com/MauricioCafiero/ExplicitlyCorrelatedGaussians_StochasticGrowth) — stochastic optimization of explicitly correlated gaussian wavefunctions
 - [MACE_UseAndTrain](https://github.com/MauricioCafiero/MACE_UseAndTrain) — use/fine-tune MACE from GFN2 data
+- [schnet_train_inference](https://github.com/MauricioCafiero/schnet_train_inference) — SchNetPack potentials trained on GFN2-xTB energies and forces
+- [run_aimnet](https://github.com/MauricioCafiero/run_aimnet) — AIMNet2 + ASE single points, optimization, vibrations, and MD from SMILES or XYZ
+- [NEB_Maillard](https://github.com/MauricioCafiero/NEB_Maillard) — nudged-elastic-band transition-state search for Maillard reactions
 
 ## Educational Resources
 - [CafChem](https://github.com/MauricioCafiero/CafChem) — libraries/modules for the CafChem computational chemistry / drug design tools
