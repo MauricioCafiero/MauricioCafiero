@@ -39,6 +39,7 @@ An OpenMM molecular-dynamics pipeline for solvated protein/ligand complexes and 
 ## Drug Design
 - [UMADock](https://github.com/MauricioCafiero/UMADock) — MLIP-scored blind docking
 - [dock_assist](https://github.com/MauricioCafiero/dock_assist) — conversational AI-assisted blind docking
+- [gnina_local](https://github.com/MauricioCafiero/gnina_local) — gnina CNN docking from the prebuilt release, with no NVIDIA GPU, CUDA toolkit, or sudo
 - [MoDrAg](https://github.com/MauricioCafiero/MoDrAg) — modular drug-design AI agent
 - [MoDrAg_CLI](https://github.com/MauricioCafiero/MoDrAg_CLI) — command-line MoDrAg
 - [admet_assist](https://github.com/MauricioCafiero/admet_assist) — local ADMET prediction
@@ -85,5 +86,6 @@ An OpenMM molecular-dynamics pipeline for solvated protein/ligand complexes and 
 ## Educational Resources
 - [CafChem](https://github.com/MauricioCafiero/CafChem) — libraries/modules for the CafChem computational chemistry / drug design tools
 - [CafChemTeach](https://github.com/MauricioCafiero/CafChemTeach) — notebooks for the Python, Machine Learning, and AI for Chemistry module
+- [CafChem_Teaching_Notebooks](https://github.com/MauricioCafiero/CafChem_Teaching_Notebooks) — notebooks for classes
 - [CafChemQuantum](https://github.com/MauricioCafiero/CafChemQuantum) — quantum computing practice and teaching code in Q#, Qiskit, and Cirq
 - [Java_teaching_examples](https://github.com/MauricioCafiero/Java_teaching_examples) — linear regression with a Java GUI
